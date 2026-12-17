@@ -4,8 +4,8 @@ Este repositório é o Desafio de Projeto que fecha o Bootcamp [Neo4j Certified 
 
 ## Minha Certificação
 
-- **Nome:** Seu Nome
-- **Certificado:** https://graphacademy.neo4j.com/c/seu-codigo
+- **Nome:** Gustavo Aoyagi
+- **Certificado:** https://graphacademy.neo4j.com/c/b8d9ad30-73fb-49a9-b92b-2f254a4bcd58
 
 ## Como Foi a Jornada (opcional)
 
